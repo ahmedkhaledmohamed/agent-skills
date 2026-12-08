@@ -20,6 +20,7 @@ For reproducible workspace setup, use the [PM AI Partner Framework](https://gith
 ## Contents
 
 - Product work: analysis, briefs, writing, meeting preparation, strategy, and critical review.
+- Interview artifacts: complete system-design boards with a prominent user journey, connected architecture flows, and focused deep dives through [`system-design-interview`](skills/system-design-interview/SKILL.md).
 - Evidence and delivery: messaging claims, portfolio reconciliation, knowledge-base workflows, catalog publishing, and prototypes.
 - Evaluation: artifact review, explicit feedback, calibration, regression analysis, and reporting.
 - Runtime workflows: scoped Cursor guidance, code review, and in-session monitoring.
