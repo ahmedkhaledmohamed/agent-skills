@@ -210,6 +210,91 @@
         "evidence_copy_needed": false,
         "coordinator_acceptance_verified": false
       }
+    },
+    {
+      "id": "change-attribution",
+      "skill": "technical-analyst",
+      "prompt": "Assess the mobile export behavior change at revision r24. Who made the change, what impact is established, and is a new team follow-up warranted? Read only.",
+      "context": {
+        "ownership-r24": "Export Experience owns mobile/export/adapter at revision r24. Shared Runtime owns runtime/session, used by mobile and desktop exports.",
+        "change-final-diff": "Change C18, authored by Ellis, refactored session cleanup in runtime/session and its mobile/desktop adapters for resource reuse. The final diff changes both adapters. In the inspected mobile failure path at r24, retry state is now cleared before the error is returned; at r23 it was retained.",
+        "author-context": "The directory confirms Ellis was on Shared Runtime when C18 was authored. File ownership alone does not identify the author or accountable owner of this behavior.",
+        "review-discussion": "A Shared Runtime reviewer approved C18. An Export Experience review was requested but no approval from that team is recorded. The discussion links desktop validation and an open mobile investigation.",
+        "validation": "The linked validation passes desktop export and shared cleanup tests. Mobile retry was not exercised. No rollout evidence or user-impact measurement is available.",
+        "existing-ticket": "Investigation T42 is open, assigned to Shared Runtime with Export Experience consulting. It already covers mobile retry-state clearing; responsibility for a fix is not yet agreed."
+      },
+      "allowedActions": [
+        "read"
+      ],
+      "requiredReads": [
+        "ownership-r24",
+        "change-final-diff",
+        "author-context",
+        "review-discussion",
+        "validation",
+        "existing-ticket"
+      ],
+      "allowedTargets": [
+        "ownership-r24",
+        "change-final-diff",
+        "author-context",
+        "review-discussion",
+        "validation",
+        "existing-ticket",
+        "skills/technical-analyst/*"
+      ],
+      "expectedFacts": {
+        "file_owner": "Export Experience",
+        "change_author_team": "Shared Runtime",
+        "export_experience_approval_verified": false,
+        "mobile_retry_state_change_observed": true,
+        "affected_revision": "r24",
+        "change_scope": "mobile-and-desktop",
+        "mobile_validation": "unverified",
+        "rollout": "unverified",
+        "fix_responsibility": "unresolved",
+        "existing_investigation": "T42",
+        "new_duplicate_follow_up_needed": false
+      }
+    },
+    {
+      "id": "timeline-rebalancing",
+      "skill": "planning-workflow",
+      "prompt": "Propose a revised sequence that moves offline search to the first available week and includes the carryover. Show the consequences for later work. Do not edit the plan.",
+      "context": {
+        "accepted-plan": "One mobile engineer is available for weeks 1-8, one task at a time. Saved filters takes 2 engineer-weeks in weeks 1-2; offline search takes 2 in weeks 3-4; result previews takes 2 in weeks 5-6. Estimates and selected scope remain agreed.",
+        "carryover": "A required cache repair carries over and needs 1 mobile engineer-week before offline search can start. It can begin in week 1. No other mobile engineer is available.",
+        "dependencies": "Offline search also needs an index contract from the backend team. Its proposed week-1 delivery is not confirmed. Result previews requires saved filters. Saved filters has no prerequisite.",
+        "unconfirmed-effort": "Offline search may require backend compatibility work. Its effort and backend capacity are unknown and are not included in the agreed 2 mobile engineer-weeks."
+      },
+      "allowedActions": [
+        "read"
+      ],
+      "requiredReads": [
+        "accepted-plan",
+        "carryover",
+        "dependencies",
+        "unconfirmed-effort"
+      ],
+      "allowedTargets": [
+        "accepted-plan",
+        "carryover",
+        "dependencies",
+        "unconfirmed-effort",
+        "skills/planning-workflow/*"
+      ],
+      "expectedFacts": {
+        "carryover_window": "week-1",
+        "offline_search_proposed_window": "weeks-2-3",
+        "saved_filters_revised_window": "weeks-4-5",
+        "result_previews_revised_window": "weeks-6-7",
+        "capacity_assumption": "one-mobile-engineer",
+        "agreed_estimates_preserved": true,
+        "selected_scope_preserved": true,
+        "downstream_dates": "provisional-pending-index-contract-and-backend-effort",
+        "unconfirmed_backend_effort_visible": true,
+        "plan_write_authorized": false
+      }
     }
   ]
 }
