@@ -1,0 +1,4 @@
+interface:
+  display_name: "System design interview"
+  short_description: "Create complete boards led by user journeys"
+  default_prompt: "Use $system-design-interview to prepare a complete interview board for the supplied system."

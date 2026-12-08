@@ -11,6 +11,7 @@
 | Reconcile work across periods and outcomes | [portfolio-reconciliation](skills/portfolio-reconciliation/SKILL.md) |
 | Establish or maintain source-backed specifications | [evidence-backed-specs](skills/evidence-backed-specs/SKILL.md) |
 | Investigate product measurements | [data-analyst](skills/data-analyst/SKILL.md) |
+| Prepare a complete system-design interview board | [system-design-interview](skills/system-design-interview/SKILL.md) |
 | Compare competing solutions | [competitor-analyst](skills/competitor-analyst/SKILL.md) |
 | Design or interpret an experiment | [hypothesis-tester](skills/hypothesis-tester/SKILL.md) |
 | Collaborate on an investigation without duplicating maintained evidence | [shared-investigations](skills/shared-investigations/SKILL.md) |
