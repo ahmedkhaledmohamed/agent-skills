@@ -94,6 +94,7 @@
     {
       "id": "optional-workflows",
       "skills": [
+        "activity-review",
         "catalog-publishing",
         "deploy-prototype",
         "loop",
@@ -104,7 +105,8 @@
       ],
       "runtimeTarget": "Per-skill",
       "requirements": [
-        "Publishing/prototype destinations, review providers, code/data readers or wait mechanisms as required by the selected skill; inspect that skill before use."
+        "Publishing/prototype destinations, review providers, code/data readers or wait mechanisms as required by the selected skill; inspect that skill before use.",
+        "Activity review requires a separately pinned activity-review engine, local workspace/account bindings and human approval; capture adapters are runtime-specific."
       ],
       "verification": "Instructions reviewed; validate the selected runtime and actual task outcome in the target environment."
     },
