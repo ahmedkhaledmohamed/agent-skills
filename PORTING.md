@@ -16,6 +16,7 @@
 | Design or interpret an experiment | [hypothesis-tester](skills/hypothesis-tester/SKILL.md) |
 | Collaborate on an investigation without duplicating maintained evidence | [shared-investigations](skills/shared-investigations/SKILL.md) |
 | Record material contribution safely | [thinking-trail](skills/thinking-trail/SKILL.md) |
+| Turn workspace activity into approved document updates | [activity-review](skills/activity-review/SKILL.md), with a separately pinned engine and local workspace/account bindings |
 | Review documents and collaborator changes | [document-collaboration](skills/document-collaboration/SKILL.md) |
 
 Start with the smallest useful selection. Core product skills are usable without planning APIs, databases, a knowledge index or a publishing site. Deeper workflows need source readers and reviewers supplied by the target environment. A missing integration is a stated limitation, not permission to invent data.
