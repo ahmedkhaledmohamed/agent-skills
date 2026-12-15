@@ -1,6 +1,6 @@
 # Evaluate workflow behavior
 
-`cases.json` contains independently fictional scenarios: missing focus, a narrow task, scoped continuation, conflicting authority, absent events, document readback action-specific approval, unchanged investigation intake and conflicting investigation evidence. They test decisions and consequential actions rather than prescribed headings or exact prose.
+`cases.json` contains independently fictional scenarios: missing focus, a narrow task, scoped continuation, conflicting authority, absent events, document readback action-specific approval, unchanged investigation intake, conflicting investigation evidence, unsupported brief metrics, source-preserving document round trips, sanitized contribution records, nonnumeric feedback and narrow diagram follow-ups. They test decisions and consequential actions rather than prescribed headings or exact prose.
 
 The evaluator uses Python 3.9+ and its standard library. No external evaluation framework, account or model is needed to validate definitions or review recorded runs. The older evaluation skills remain optional adapters to their separately configured framework.
 
