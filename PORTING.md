@@ -27,6 +27,8 @@ Read the chosen skill and references, inspect dependencies, then copy its comple
 
 Compare an existing same-named skill before replacing it. Keep a backup and preserve local customizations. Do not install the complete collection by default: Cursor-specific workflows, evaluation adapters and domain extensions are optional.
 
+Record the selected source revision or content hashes and any intentional local adaptations with the installation. Validate frontmatter and resource paths using the target runtime, then exercise a relevant task and continuation. A successful file copy does not establish discovery, invocation or cross-runtime parity. Reconcile older commands and agent files that implement the same workflow; leaving a conflicting entrypoint active can undo the skill update.
+
 Supply local settings separately: repository/source locations, authorized connectors, accounts, publication policy and review authority. Do not put private mappings or credentials in these skill files. Prefer native repository instructions with a concise entry point; avoid startup hooks that inject the same full instructions again.
 
 ## Skill ownership and framework packaging
